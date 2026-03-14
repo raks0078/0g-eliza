@@ -16,7 +16,7 @@ import {
 import { apiClient } from "@/lib/api";
 import { NavLink, useLocation } from "react-router";
 import { type UUID } from "@elizaos/core";
-import { Book, Cog, User } from "lucide-react";
+import { Book, Cog, ScanLine, User } from "lucide-react";
 import ConnectionStatus from "./connection-status";
 
 export function AppSidebar() {
@@ -99,6 +99,15 @@ export function AppSidebar() {
             </SidebarContent>
             <SidebarFooter>
                 <SidebarMenu>
+                    <SidebarMenuItem>
+                        <NavLink to="/solana-tools">
+                            <SidebarMenuButton
+                                isActive={location.pathname.includes("solana-tools")}
+                            >
+                                <ScanLine /> Solana Tools
+                            </SidebarMenuButton>
+                        </NavLink>
+                    </SidebarMenuItem>
                     <SidebarMenuItem>
                         <NavLink
                             to="https://elizaos.github.io/eliza/docs/intro/"
