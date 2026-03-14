@@ -8,6 +8,7 @@ import { BrowserRouter, Route, Routes } from "react-router";
 import Chat from "./routes/chat";
 import Overview from "./routes/overview";
 import Home from "./routes/home";
+import SolanaAccountPreview from "./routes/solana-account-preview";
 import useVersion from "./hooks/use-version";
 
 const queryClient = new QueryClient({
@@ -43,6 +44,10 @@ function App() {
                                         <Route
                                             path="settings/:agentId"
                                             element={<Overview />}
+                                        />
+                                        <Route
+                                            path="solana-tools"
+                                            element={<SolanaAccountPreview />}
                                         />
                                     </Routes>
                                 </div>
